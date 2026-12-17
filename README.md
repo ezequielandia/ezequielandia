@@ -2,6 +2,7 @@
 
 **Software Developer & AI Integrator | SaaS · Network Architecture · Cloud Infra**
 Desarrollador de Software e Infraestructura con experiencia en desarrollo potenciado por IA y resiliencia de sistemas en entornos de alta disponibilidad (Oil & Gas).
+
 📍 *Bahía Blanca, Buenos Aires, Argentina*
 
 [![EA-Soft](https://img.shields.io/badge/EA_Soft-Visitar_Web-00b4b6?style=for-the-badge&logo=firebase)](https://ea-soft.web.app/)
