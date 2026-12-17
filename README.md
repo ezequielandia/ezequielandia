@@ -3,6 +3,7 @@
 **Software Developer | Prompt Engineer | IT Support Specialist**
 📍 *Bahía Blanca, Buenos Aires, Argentina*
 
+[![EA-Soft](https://img.shields.io/badge/EA_Soft-Visitar_Web-00b4b6?style=for-the-badge&logo=firebase)](https://ea-soft.web.app/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visitar_Web-00b4b6?style=for-the-badge&logo=firebase)](https://sandia-portfolio.web.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0e76a8?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/Ezequiel-Andia)
 
